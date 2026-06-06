@@ -1,5 +1,23 @@
 # Changelog
 
+## [6.5.0](https://github.com/bdfinst/agentic-dev-team/compare/dev-team-v6.4.0...dev-team-v6.5.0) (2026-06-06)
+
+
+### Features
+
+* **cost-meter:** attribute spend per command and per fix-loop iteration ([#147](https://github.com/bdfinst/agentic-dev-team/issues/147)) ([05203d5](https://github.com/bdfinst/agentic-dev-team/commit/05203d51c0c97f19b8a4a04dba460eb18fc8ec37))
+* **telemetry:** capture agent-/auto-invoked skills distinctly; tighten bypass detection ([#145](https://github.com/bdfinst/agentic-dev-team/issues/145)) ([2d025f1](https://github.com/bdfinst/agentic-dev-team/commit/2d025f1b4a59b634492204d6c7a93d98c932155a))
+
+
+### Bug Fixes
+
+* extend prose-honesty gate to sibling docs and clean un-instrumented targets ([#137](https://github.com/bdfinst/agentic-dev-team/issues/137)) ([e537495](https://github.com/bdfinst/agentic-dev-team/commit/e537495ec6389124042163c80011a4a3f9ce2c62))
+
+
+### Documentation
+
+* remove implemented and issue-converted design docs ([#120](https://github.com/bdfinst/agentic-dev-team/issues/120)) ([11aa734](https://github.com/bdfinst/agentic-dev-team/commit/11aa734efc3fafab1a14e0839891397560f72ff2))
+
 ## [6.4.0](https://github.com/bdfinst/agentic-dev-team/compare/dev-team-v6.3.0...dev-team-v6.4.0) (2026-06-06)
 
 

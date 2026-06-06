@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.2](https://github.com/bdfinst/agentic-dev-team/compare/security-assessment-v3.1.1...security-assessment-v3.1.2) (2026-06-06)
+
+
+### Documentation
+
+* remove implemented and issue-converted design docs ([#120](https://github.com/bdfinst/agentic-dev-team/issues/120)) ([11aa734](https://github.com/bdfinst/agentic-dev-team/commit/11aa734efc3fafab1a14e0839891397560f72ff2))
+
 ## [3.1.1](https://github.com/bdfinst/agentic-dev-team/compare/security-assessment-v3.1.0...security-assessment-v3.1.1) (2026-06-05)
 
 
